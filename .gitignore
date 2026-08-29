@@ -1,0 +1,11 @@
+# OpenSquilla 内部文件
+.opensquilla/
+
+# 系统文件
+Thumbs.db
+.DS_Store
+
+# 编辑器
+*.swp
+*.swo
+*~
